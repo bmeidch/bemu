@@ -1,7 +1,7 @@
 indonesia.xml
 https://iptv-epg.org/files/epg-id.xml
 
-indonesia.xml
+indonesia1.xml
 https://www.open-epg.com/files/indonesia.xml
 
 malaysia.xml
